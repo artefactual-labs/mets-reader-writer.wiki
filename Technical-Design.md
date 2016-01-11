@@ -1,6 +1,7 @@
 # Ideas
 
 * Store information in a sqlite DB (possibly in memory) to make querying for an object/metadata easier
+* Allow for lazy parsing so we don't have to load the whole file into memory and keep it there
 * 
 
 * Original discussion here https://docs.google.com/document/d/1hJ9KrmnpRU-aQBD07dC7n21njN1bwYq-MxK0RUpHhV0/edit# (Access restricted)
