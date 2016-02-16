@@ -2,7 +2,13 @@
 
 * Store information in a sqlite DB (possibly in memory) to make querying for an object/metadata easier
 * Allow for lazy parsing so we don't have to load the whole file into memory and keep it there
-* 
+* Parsing: Iterate through fileSec to generate FSEntrys, because the structMap may not have all objects. Then go through structMap and build structmap structure from nested lists (or something else?) of the already-created structMaps
+ * Add FSEntrys from structMap as needed, if fileSec dooesn't have everything?
+ * Move parent/children out of the FSEntry into the METSDocument
+ * Move type out of FSEntry into structMap structure
+ * Allows multiple structMaps
+ * Add create structmap functions
+ * Move FSEntry parsing into FSEntry? An FSEntry is mostly collecting info from several mets structures
 
 * Original discussion here https://docs.google.com/document/d/1hJ9KrmnpRU-aQBD07dC7n21njN1bwYq-MxK0RUpHhV0/edit# (Access restricted)
 
