@@ -1,5 +1,22 @@
 The METS reader/writer (metsrw) is a library to make it easier to work with METS XML files in Python.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Goals](#goals)
+  - [Design](#design)
+  - [Technical](#technical)
+- [Use Cases & Proposed API](#use-cases-&-proposed-api)
+  - [Creation](#creation)
+  - [Search](#search)
+  - [Create & Update](#create-&-update)
+  - [Validation](#validation)
+  - [Output](#output)
+- [Other standards](#other-standards)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Goals
 
 ## Design
