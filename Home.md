@@ -107,3 +107,10 @@ Write a METS file
     mets.tostring()  # Outputs a string
     mets.serialize()  # Outputs lxml.Element
     mets.totree() # Outputs lxml.Element or lxml.ElementTree
+
+# Other standards
+
+METS can wrap other standards, notably PREMIS & DublinCore.  Since this is the *METS* reader/writer, these should be kept as optional plugins and used as needed.
+
+Possible external libraries:
+* PREMIS https://github.com/uchicago-library/uchicagoldr-premiswork
